@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Arr</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="background"></canvas>
+
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a class="brand" href="#hero">Jangan Pencet!</a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks" role="menubar">
+        <li role="none"><a role="menuitem" class="nav-link" href="#hero">Home</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#profil">Profil</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#projects">Proyek</a></li>
+        <li role="none"><a role="menuitem" class="nav-link" href="#contact">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="hero" class="hero">
+    <div class="hero-inner">
+      <h1>Halo, Saya <span class="highlight" style="color:#38bdf8">Arya</span></h1>
+      <p class="lead reveal">Mahasiswa & Calon Fullstack/Machine Learning</p>
+      <a class="cta" href="#projects">Lihat Proyek</a>
+    </div>
+  </header>
+
+  <section id="profil" class="section">
+    <div class="container center">
+      <img src="fotoku.jpg" alt="Foto Profil" class="foto-profil reveal">
+      <p class="intro reveal" style="max-width:720px;margin:18px auto 0;color:#cbd5e1">
+        Hallo! Saya sedang belajar membuat website portofolio untuk memperkenalkan diri, menampilkan proyek, dan terus belajar UI/UX serta front-end,Yah walaupun dengan bantuan AI Saya harap saya masih dapat tersu berkembang sehingga dapat menciptakan AI tersebut sendiri.Karena saya seorang yang baru saja terjun ke dunia pemrograman dari sekolah yang berbasis jarang dengan teknologi.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h2 class="reveal">Proyek Terbaru</h2>
+      <div class="card reveal" style="margin-top:12px">
+        <h3>Website Portofolio</h3>
+        <p>Baru belajar bang jadi untuk proyek nyusul nanti 🙏.</p>
+        <a href="#" class="btn">Lihat Proyek</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container center">
+      <h2 class="reveal">Hubungi Saya</h2>
+      <p class="reveal">Email: <a href="mailto:emailkamu@gmail.com">MuhammadNooraryasaputra@gmail.com</a></p>
+      <p class="reveal">Instagram: <a href="https://instagram.com/username" target="_blank">@_aryasaputra._</a></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © <span id="year"></span> Dibuat Ya karena kepengen aja si hehe
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
